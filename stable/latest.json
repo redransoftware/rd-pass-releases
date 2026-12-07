@@ -1,0 +1,11 @@
+{
+  "producto": "RD-PASS",
+  "canal": "stable",
+  "version": "1.0.0",
+  "dbVersion": 3,
+  "minVersion": "1.0.0",
+  "fecha": "2026-12-07",
+  "url": "https://github.com/redransoftware/rd-pass-releases/releases/download/v1.0.0/rd-pass-update-1.0.0.zip",
+  "sha256": "422607b7ea79b5968a7b96e2be503501568cc786a7fbc562c1362eb74ecb5272",
+  "notas": "Primera versión pública de RD-PASS: Java 21, instaladores Windows y Linux, doble validación TOTP con códigos de recuperación y actualizaciones automáticas con SHA-256, copia de seguridad y rollback."
+}
