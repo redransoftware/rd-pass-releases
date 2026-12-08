@@ -1,11 +1,11 @@
 {
     "producto":  "RD-PASS",
     "canal":  "stable",
-    "version":  "1.0.4",
+    "version":  "1.0.5",
     "dbVersion":  3,
     "minVersion":  "1.0.0",
     "fecha":  "2026-12-08",
-    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v1.0.4/rd-pass-update-1.0.4.zip",
-    "sha256":  "ca9505bb2c4e7db82b41e13a536006c07df6f4e1208456e76dc05923f436c697",
-    "notas":  "Añade el email de registro cifrado en las entradas. Incluye el selector de tema y las correcciones de actualizacion e instalador."
+    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v1.0.5/rd-pass-update-1.0.5.zip",
+    "sha256":  "bebf2d16af3a16075e84e6b298e7e07b755e8230a22f70a5ec511a531a269e30",
+    "notas":  "Copias de seguridad cifradas con contrasena: descarga del volcado y la clave maestra, y restauracion guiada con copia previa y rollback. Incluye email de registro y selector de tema."
 }
