@@ -1,11 +1,11 @@
 {
     "producto":  "RD-PASS",
     "canal":  "stable",
-    "version":  "2.0.1",
+    "version":  "2.0.2",
     "dbVersion":  4,
     "minVersion":  "1.0.0",
     "fecha":  "2026-12-08",
-    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v2.0.1/rd-pass-update-2.0.1.zip",
-    "sha256":  "5c83ec927ed559f33e8e2da8616c5e86298e60f3a22439ae7d145997f8a1731c",
-    "notas":  "Corrige el registro de nuevas cuentas. El navegador podia conservar en cache un api.js antiguo sin la funcion register; ahora los modulos JavaScript van versionados y JS/CSS se sirven con cache no-store."
+    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v2.0.2/rd-pass-update-2.0.2.zip",
+    "sha256":  "5d02667f6f44be4425f46d20f135119e91e9dce5092349d7921a049becc483fa",
+    "notas":  "Actualizaciones automaticas tambien en Linux con systemd (descarga, SHA-256, pg_dump, parada, health check y rollback). Instalador Linux autonomo con Java 21. Perfil de produccion con bind configurable, proxys de confianza y cookies seguras. Guia completa de acceso exterior seguro."
 }
