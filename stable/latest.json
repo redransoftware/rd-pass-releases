@@ -1,11 +1,11 @@
 {
-  "producto": "RD-PASS",
-  "canal": "stable",
-  "version": "1.0.0",
-  "dbVersion": 3,
-  "minVersion": "1.0.0",
-  "fecha": "2026-12-07",
-  "url": "https://github.com/redransoftware/rd-pass-releases/releases/download/v1.0.0/rd-pass-update-1.0.0.zip",
-  "sha256": "422607b7ea79b5968a7b96e2be503501568cc786a7fbc562c1362eb74ecb5272",
-  "notas": "Primera versión pública de RD-PASS: Java 21, instaladores Windows y Linux, doble validación TOTP con códigos de recuperación y actualizaciones automáticas con SHA-256, copia de seguridad y rollback."
+    "producto":  "RD-PASS",
+    "canal":  "stable",
+    "version":  "1.0.1",
+    "dbVersion":  3,
+    "minVersion":  "1.0.0",
+    "fecha":  "2026-12-08",
+    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v1.0.1/rd-pass-update-1.0.1.zip",
+    "sha256":  "cd81d0d92f97e9c2b82f268eb2d666461f72af3435ca8fdc2e13435f50205673",
+    "notas":  "Selector de tema (Sistema, Claro u Oscuro) en Ajustes. Corrige tambien la generacion de la clave maestra en instaladores con PowerShell 5.1."
 }
