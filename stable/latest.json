@@ -1,11 +1,11 @@
 {
     "producto":  "RD-PASS",
     "canal":  "stable",
-    "version":  "1.0.1",
+    "version":  "1.0.2",
     "dbVersion":  3,
     "minVersion":  "1.0.0",
     "fecha":  "2026-12-08",
-    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v1.0.1/rd-pass-update-1.0.1.zip",
-    "sha256":  "cd81d0d92f97e9c2b82f268eb2d666461f72af3435ca8fdc2e13435f50205673",
-    "notas":  "Selector de tema (Sistema, Claro u Oscuro) en Ajustes. Corrige tambien la generacion de la clave maestra en instaladores con PowerShell 5.1."
+    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v1.0.2/rd-pass-update-1.0.2.zip",
+    "sha256":  "ef036d2ccd49c348a078864da870a422fcee8ee7d160cb73c8260ca08d3172fa",
+    "notas":  "Selector de tema (Sistema, Claro u Oscuro) en Ajustes. Corrige la extraccion del actualizador en Windows y la generacion de la clave maestra con PowerShell 5.1."
 }
