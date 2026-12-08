@@ -1,11 +1,11 @@
 {
     "producto":  "RD-PASS",
     "canal":  "stable",
-    "version":  "1.0.6",
-    "dbVersion":  3,
+    "version":  "2.0.0",
+    "dbVersion":  4,
     "minVersion":  "1.0.0",
     "fecha":  "2026-12-08",
-    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v1.0.6/rd-pass-update-1.0.6.zip",
-    "sha256":  "5557094bcc91e96e42e532d2ca2b6f0593024acd183c05bd956c31a1435fdf70",
-    "notas":  "Copias de seguridad automaticas diarias a la hora configurada, con retencion de 7 a 365 dias y borrado de las antiguas. Incluye copias manuales cifradas y restauracion guiada."
+    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v2.0.0/rd-pass-update-2.0.0.zip",
+    "sha256":  "6a2fccbf2401f55e2b10b107a9aa8df2c7c88c565ee2c7e2ea69f69e61a70065",
+    "notas":  "Version multiusuario: una sola instalacion y URL para toda la casa. Cuenta administradora, registro de usuarios, clave de boveda independiente por usuario, aislamiento de datos, copias automaticas y restauracion por usuario, y copia completa del servidor para el administrador. Incluye migracion transparente de las entradas existentes."
 }
