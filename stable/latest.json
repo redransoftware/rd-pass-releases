@@ -1,11 +1,11 @@
 {
     "producto":  "RD-PASS",
     "canal":  "stable",
-    "version":  "1.0.3",
+    "version":  "1.0.4",
     "dbVersion":  3,
     "minVersion":  "1.0.0",
     "fecha":  "2026-12-08",
-    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v1.0.3/rd-pass-update-1.0.3.zip",
-    "sha256":  "96594b6770823bdfdd199b9e7558bd5990cc9a9c89e445ea7c8ccc7ff8f7bada",
-    "notas":  "Corrige la cache del navegador versionando app.js y app.css. Incluye el selector de tema y las correcciones de actualizacion e instalador."
+    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v1.0.4/rd-pass-update-1.0.4.zip",
+    "sha256":  "ca9505bb2c4e7db82b41e13a536006c07df6f4e1208456e76dc05923f436c697",
+    "notas":  "Añade el email de registro cifrado en las entradas. Incluye el selector de tema y las correcciones de actualizacion e instalador."
 }
