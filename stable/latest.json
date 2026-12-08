@@ -1,11 +1,11 @@
 {
     "producto":  "RD-PASS",
     "canal":  "stable",
-    "version":  "2.0.0",
+    "version":  "2.0.1",
     "dbVersion":  4,
     "minVersion":  "1.0.0",
     "fecha":  "2026-12-08",
-    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v2.0.0/rd-pass-update-2.0.0.zip",
-    "sha256":  "6a2fccbf2401f55e2b10b107a9aa8df2c7c88c565ee2c7e2ea69f69e61a70065",
-    "notas":  "Version multiusuario: una sola instalacion y URL para toda la casa. Cuenta administradora, registro de usuarios, clave de boveda independiente por usuario, aislamiento de datos, copias automaticas y restauracion por usuario, y copia completa del servidor para el administrador. Incluye migracion transparente de las entradas existentes."
+    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v2.0.1/rd-pass-update-2.0.1.zip",
+    "sha256":  "5c83ec927ed559f33e8e2da8616c5e86298e60f3a22439ae7d145997f8a1731c",
+    "notas":  "Corrige el registro de nuevas cuentas. El navegador podia conservar en cache un api.js antiguo sin la funcion register; ahora los modulos JavaScript van versionados y JS/CSS se sirven con cache no-store."
 }
