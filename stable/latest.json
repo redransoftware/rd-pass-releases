@@ -1,11 +1,11 @@
 {
     "producto":  "RD-PASS",
     "canal":  "stable",
-    "version":  "2.0.2",
+    "version":  "2.0.3",
     "dbVersion":  4,
     "minVersion":  "1.0.0",
     "fecha":  "2026-12-08",
-    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v2.0.2/rd-pass-update-2.0.2.zip",
-    "sha256":  "5d02667f6f44be4425f46d20f135119e91e9dce5092349d7921a049becc483fa",
-    "notas":  "Actualizaciones automaticas tambien en Linux con systemd (descarga, SHA-256, pg_dump, parada, health check y rollback). Instalador Linux autonomo con Java 21. Perfil de produccion con bind configurable, proxys de confianza y cookies seguras. Guia completa de acceso exterior seguro."
+    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v2.0.3/rd-pass-update-2.0.3.zip",
+    "sha256":  "216077880417c4bf38a15098094432edb5452c4ad159e19a4d093ba43a00640f",
+    "notas":  "Corrige el rollback: vacia el esquema public antes de restaurar una base anterior y evita que queden tablas de versiones nuevas. Incluye actualizaciones automaticas Linux con systemd, instalador Linux autonomo con Java 21, perfil de produccion con bind y proxys de confianza, y guia de acceso exterior seguro."
 }
