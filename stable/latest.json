@@ -1,11 +1,11 @@
 {
     "producto":  "RD-PASS",
     "canal":  "stable",
-    "version":  "2.0.4",
-    "dbVersion":  5,
+    "version":  "2.1.0",
+    "dbVersion":  6,
     "minVersion":  "1.0.0",
     "fecha":  "2026-12-10",
-    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v2.0.4/rd-pass-update-2.0.4.zip",
-    "sha256":  "a332df63da878d7d490bc75586f7d25595d16345bc99d2b2e76ef98b8ef15fc3",
-    "notas":  "Corrige el instalador Linux (SERVICE y psql -p). Separa la copia inmediata (rd-pass-ahora-*), guarda ultima_auto en base de datos (V5) y recupera al arrancar la ultima copia programada perdida."
+    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v2.1.0/rd-pass-update-2.1.0.zip",
+    "sha256":  "fc8fb96d40839d7196b09c224f598596bf3cdced452bbd5a4dfdcd41495936e2",
+    "notas":  "Tipos de entrada Login, Tarjeta, Movil/SIM y Nota segura (V6). Solo los logins pasan por HIBP y rotacion; PIN, PUK, CVV y numeros de tarjeta no se analizan. Revelado auditado de secretos."
 }
