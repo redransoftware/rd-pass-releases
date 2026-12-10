@@ -1,11 +1,11 @@
 {
     "producto":  "RD-PASS",
     "canal":  "stable",
-    "version":  "2.0.3",
-    "dbVersion":  4,
+    "version":  "2.0.4",
+    "dbVersion":  5,
     "minVersion":  "1.0.0",
-    "fecha":  "2026-12-08",
-    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v2.0.3/rd-pass-update-2.0.3.zip",
-    "sha256":  "216077880417c4bf38a15098094432edb5452c4ad159e19a4d093ba43a00640f",
-    "notas":  "Corrige el rollback: vacia el esquema public antes de restaurar una base anterior y evita que queden tablas de versiones nuevas. Incluye actualizaciones automaticas Linux con systemd, instalador Linux autonomo con Java 21, perfil de produccion con bind y proxys de confianza, y guia de acceso exterior seguro."
+    "fecha":  "2026-12-10",
+    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v2.0.4/rd-pass-update-2.0.4.zip",
+    "sha256":  "a332df63da878d7d490bc75586f7d25595d16345bc99d2b2e76ef98b8ef15fc3",
+    "notas":  "Corrige el instalador Linux (SERVICE y psql -p). Separa la copia inmediata (rd-pass-ahora-*), guarda ultima_auto en base de datos (V5) y recupera al arrancar la ultima copia programada perdida."
 }
