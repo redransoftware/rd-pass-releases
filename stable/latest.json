@@ -1,11 +1,11 @@
 {
     "producto":  "RD-PASS",
     "canal":  "stable",
-    "version":  "2.1.0",
+    "version":  "2.1.1",
     "dbVersion":  6,
     "minVersion":  "1.0.0",
     "fecha":  "2026-12-10",
-    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v2.1.0/rd-pass-update-2.1.0.zip",
-    "sha256":  "fc8fb96d40839d7196b09c224f598596bf3cdced452bbd5a4dfdcd41495936e2",
-    "notas":  "Tipos de entrada Login, Tarjeta, Movil/SIM y Nota segura (V6). Solo los logins pasan por HIBP y rotacion; PIN, PUK, CVV y numeros de tarjeta no se analizan. Revelado auditado de secretos."
+    "url":  "https://github.com/redransoftware/rd-pass-releases/releases/download/v2.1.1/rd-pass-update-2.1.1.zip",
+    "sha256":  "472a2e626971350fd73f0dece7aec0001723386c6b1bd45661aa7bae5cdf5f2c",
+    "notas":  "Anade filtro por tipo de entrada en la pantalla principal: Login, Tarjeta, Movil/SIM y Nota segura, combinable con busqueda, estado y familia."
 }
